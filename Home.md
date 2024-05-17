@@ -1,1 +1,1 @@
-Welcome to the v2ray wiki!
+![V2Ray一键安装脚本](https://github.com/Virlier/v2ray/blob/master/233boy.png)
